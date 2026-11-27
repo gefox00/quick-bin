@@ -1,5 +1,13 @@
 # Changelog
 
+## Rev.02 — 2026-11-27
+
+- Added an inset corrugated stacking guide and printable outward chamfer.
+- Kept Rev.01 external dimensions and nominal opening geometry.
+- Added editable clearance, guide height and chamfer height.
+- Added hollow and continuous-outline vase variants; retained Rev.01 files.
+- Verified default mesh topology, bounds and nominal guide clearance; physical stacking and slicing remain untested.
+
 ## Rev.01 — 2026-11-27
 
 - Initial corrugated-wall parametric storage container.

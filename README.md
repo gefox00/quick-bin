@@ -2,6 +2,18 @@
 
 A parametric, fast-print storage container designed for wide extrusion lines and minimal material usage.
 
+## Rev.02 — stacking guide / スタッキング対応（試作版）
+
+- [SCAD](src/QUICK_BIN_R02.scad) · [Vase STL](models/QUICK_BIN_R02_vase.stl) · [Hollow STL](models/QUICK_BIN_R02_hollow.stl)
+- Same outside dimensions: 150 × 100 × 60 mm. Rev.01 files are retained below.
+- Inset base follows the opening's corrugated profile. Nominal clearance: 0.6 mm per side, inset: 1.7 mm.
+- Straight guide height: 2 mm; outward chamfer: 2 mm high. No separate feet or horizontal ledge. Seating occurs on the chamfer (nominal insertion about 2.7 mm), not on a flat load-bearing shoulder.
+- Same nominal wall and floor: 1.1 mm and 1.2 mm. The chamfer has a thinner normal wall than the vertical wall.
+- Default Rev.01 opening and Rev.02 guide match in section; default STL bounds and manifold winding checked. A 180 × 120 mm / seven-long-rib variant was also rendered from SCAD.
+- Hollow mesh volume approximately 47.53 cm³ (58.9 g at 1.24 g/cm³). Actual mass and print time depend on slicing.
+- Vase model retains a single continuous external outline. Use the Rev.01 suggested vase settings as a starting point; verify that the slicer preserves the bottom transition, continuous wall and closed floor.
+- Actual fit, load capacity, slicing, print quality and stack stability are untested. Clearance and guide/chamfer heights are editable. Extreme parameter combinations may produce invalid offset outlines; inspect exported geometry before printing.
+
 ## Rev.01 — prototype / 試作版
 
 薄肉の波板側壁で剛性を確保し、造形時間を短縮することを目指す収納コンテナ。実際の高速化効果は未測定。
@@ -43,7 +55,7 @@ Open the SCAD file in OpenSCAD. Set width, depth, height, wall, bottom and rib p
 - Both supplied STL meshes: measured bounding box 150 × 100 × 60 mm; watertight and consistently oriented in mesh inspection.
 - Hollow mesh volume: approximately 48.54 cm³ (about 60.2 g at PLA density 1.24 g/cm³; not a slicer result).
 - Slicing, physical printing, load testing and timing comparison are not yet verified.
-- No lid or positive stacking mechanism in Rev.01.
+- No lid or positive stacking mechanism in Rev.01. Rev.02 adds the guide described above.
 - Not intended as a certified load-bearing or food-contact container.
 
 See [CHANGELOG](CHANGELOG.md) for revision history.

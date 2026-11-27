@@ -59,3 +59,16 @@ Open the SCAD file in OpenSCAD. Set width, depth, height, wall, bottom and rib p
 - Not intended as a certified load-bearing or food-contact container.
 
 See [CHANGELOG](CHANGELOG.md) for revision history.
+
+## Accessories / 後付けアクセサリー
+
+### Paper label holder Rev.01
+
+- [OpenSCAD](accessories/label-holder/QUICK_BIN_TAG_R01.scad) · [STL](accessories/label-holder/QUICK_BIN_TAG_R01.stl)
+- Top-loading 50 × 20 mm paper label; holder 54 × 23 × 3.4 mm (W × H × thickness).
+- 0.8 mm slot depth, 0.3 mm clearance per side, open front, bottom stop and finger notch.
+- Approx. 2.71 g PLA from mesh volume (excluding brim and adhesive).
+- Print standing on its bottom edge, as exported; use a brim and inspect the slot in the slicer. Suggested initial setting: 0.4 or 0.6 mm nozzle, 0.2 mm layers, normal slicing, no supports planned. A 0.8 mm nozzle requires separate toolpath verification.
+- Retrofit to Rev.01/02 with small pieces of double-sided tape on the outward rib crests, or compliant foam tape. Position the holder entirely below the rim (e.g. 8 mm below it); no rim hook, no bin modification.
+- Default geometry rendered in OpenSCAD and checked for manifold topology, dimensions and positive volume. Physical paper fit, adhesion, slicing and stacking clearance are not yet tested.
+

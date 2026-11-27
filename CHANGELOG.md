@@ -1,5 +1,11 @@
 # Changelog
 
+## Accessories — Label holder Rev.01 (2026-11-27)
+
+- Added a separate, top-loading paper label holder with adhesive retrofit mounting.
+- Added parametric SCAD and STL; container geometry unchanged.
+- Checked default mesh dimensions and topology; print and fit trials pending.
+
 ## Rev.02 — 2026-11-27
 
 - Added an inset corrugated stacking guide and printable outward chamfer.

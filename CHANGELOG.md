@@ -1,5 +1,12 @@
 # Changelog
 
+## Rev.03 — 2026-11-27
+
+- Complementary XY wall phases for dense side-by-side placement.
+- Retained Rev.02-style vertical stacking guide; cross-revision fit is not compatible at default dimensions.
+- Replaced Boolean hollowing with direct closed polyhedron construction.
+- Validated mesh topology, default and alternate bounds, and nominal adjacent clearances. Physical trials pending.
+
 ## Accessories — Label holder Rev.01 (2026-11-27)
 
 - Added a separate, top-loading paper label holder with adhesive retrofit mounting.

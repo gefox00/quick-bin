@@ -2,6 +2,16 @@
 
 A parametric, fast-print storage container designed for wide extrusion lines and minimal material usage.
 
+## Rev.03 — XY nesting / 横並び面合わせ（試作版）
+
+- [SCAD](src/QUICK_BIN_R03.scad) · [Vase STL](models/QUICK_BIN_R03_vase.stl) · [Hollow STL](models/QUICK_BIN_R03_hollow.stl)
+- Complementary corrugations: opposite faces differ by half a period in both X and Y. Default outside dimensions remain 150 × 100 × 60 mm.
+- Nominal grid pitch 148.6 × 98.6 mm (0.6 mm axial clearance, 2 mm wave depth). Calculated minimum Euclidean gap is about 0.562 mm in X and 0.566 mm in Y. Adjacent and diagonal default footprints do not overlap.
+- Same revision and dimensions: vertical guide retained (2 mm straight + 2 mm taper, nominal 0.6 mm normal clearance). 180° rotation preserves the profile. **Rev.01/02 and Rev.03 are not guaranteed to stack; default R02/R03 guide sections interfere.**
+- Direct closed polyhedron construction avoids a CGAL boolean failure observed with the earlier loft-difference approach. Both default OpenSCAD STL exports and a 180 × 120 mm / seven-long-rib hollow variant checked for bounds, watertightness and winding. Repository STL meshes independently generated from the same profile and checked for topology, bounds and volume.
+- Hollow volume approximately 47.88 cm³ (59.4 g at 1.24 g/cm³). Physical print, fit, loading and vase toolpaths remain untested.
+- Adjacent pitch applies to bare containers of identical dimensions and parameters; installed tags or other accessories may need additional spacing.
+
 ## Rev.02 — stacking guide / スタッキング対応（試作版）
 
 - [SCAD](src/QUICK_BIN_R02.scad) · [Vase STL](models/QUICK_BIN_R02_vase.stl) · [Hollow STL](models/QUICK_BIN_R02_hollow.stl)
